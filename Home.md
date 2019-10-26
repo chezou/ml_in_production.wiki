@@ -28,7 +28,7 @@
 
 ## Monitoring / Observability
 - [[1909.05372] Overton: A Data System for Monitoring and Improving Machine-Learned Products](https://arxiv.org/abs/1909.05372)
-  - AppleのML基盤Overtonの紹介
+  - AppleのML基盤Overtonの紹介。データのschema, data file, model tuningの情報を与えるとTF/PyTorch/CoreMLのコードを生成しデプロイまで行う。weak supervised learning, Zero-code deep learningも重要と主張
 
 # Good resources
 
