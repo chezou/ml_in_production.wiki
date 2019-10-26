@@ -25,3 +25,14 @@
 
 - [When is a neural net too big for production?](http://nlathia.github.io/2019/09/29/Large-NLP-in-prod/)
   - ML modelのデプロイパターンをRESTFul, Consumer, Cron Jobsの3つに整理。BERTを題材にSanicを使ったcookiecutterを紹介
+
+## Monitoring / Observability
+- [[1909.05372] Overton: A Data System for Monitoring and Improving Machine-Learned Products](https://arxiv.org/abs/1909.05372)
+  - AppleのML基盤Overtonの紹介
+
+# Good resources
+
+- [Awesome production machine learning](https://github.com/ethicalml/awesome-production-machine-learning)
+  - MLOpsの情報を中心にproductionでのML基盤に使える技術のリストを作成している。彼らの[メールマガジン](https://ethical.institute/mle)も新しいトピックが毎週配信されて参考になる
+- [The Batch - deeplearning.ai](https://www.deeplearning.ai/thebatch/)
+  - Andrew Ngが主催するdeeplearning.aiの提供するメールマガジン。幅広い内容が提供されており、ethicの話やproject structureの話も含まれており、opinionatedなメールマガジン。
