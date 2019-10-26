@@ -21,6 +21,10 @@
 
 # Awesome ML in production list
 
+## ML pipeline/lifecycle
+- [Best Practices for MLOps](https://clouddamcdnprodep.azureedge.net/gdc/gdcBjSfBN/original)
+  - MLOpsに関する5つのベストプラクティスをインフォグラフィックにまとめている
+
 ## Model deployment
 
 - [When is a neural net too big for production?](http://nlathia.github.io/2019/09/29/Large-NLP-in-prod/)
