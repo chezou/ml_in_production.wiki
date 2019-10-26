@@ -20,3 +20,8 @@
 本Wikiは[機械学習工学研究会 MLSE](https://sites.google.com/view/sig-mlse/)の「[本番適用のためのインフラと運用WG](https://sites.google.com/view/sig-mlse/wg#h.p_Of4vDn0AZIz-)」の活動の一貫として行っていますが、どなたでも書き込みしていただけます。
 
 # Awesome ML in production list
+
+## Model deployment
+
+- [When is a neural net too big for production?](http://nlathia.github.io/2019/09/29/Large-NLP-in-prod/)
+  - ML modelのデプロイパターンをRESTFul, Consumer, Cron Jobsの3つに整理。BERTを題材にSanicを使ったcookiecutterを紹介
