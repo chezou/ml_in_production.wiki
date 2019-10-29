@@ -25,6 +25,10 @@
 - [Best Practices for MLOps](https://clouddamcdnprodep.azureedge.net/gdc/gdcBjSfBN/original)
   - MLOpsに関する5つのベストプラクティスをインフォグラフィックにまとめている
 
+## Reproducibility/Notebook
+- [[1810.08055] Ten Simple Rules for Reproducible Research in Jupyter Notebooks](https://arxiv.org/abs/1810.08055)
+  - Jupyter Notebookの再現性に関する10のルール。途中でモデリング担当からみた分析のサイクル図があるが分析の観点が強く興味深い
+
 ## Model deployment
 
 - [When is a neural net too big for production?](http://nlathia.github.io/2019/09/29/Large-NLP-in-prod/)
