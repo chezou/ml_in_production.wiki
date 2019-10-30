@@ -49,3 +49,5 @@
 - Conferences
   - [MLOps Conference NYC](https://www.mlopsnyc.com/)
     - iguazio社が主催するMLの管理とオートメーションに関するカンファレンス
+  - [USENIX OpML'19](https://www.usenix.org/conference/opml19)
+    - MLのプロダクション・ライフサイクルに関するカンファレンス。研究と産業の横断的な取り組み。
