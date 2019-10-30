@@ -40,7 +40,12 @@
 
 # Good resources
 
-- [Awesome production machine learning](https://github.com/ethicalml/awesome-production-machine-learning)
-  - MLOpsの情報を中心にproductionでのML基盤に使える技術のリストを作成している。彼らの[メールマガジン](https://ethical.institute/mle)も新しいトピックが毎週配信されて参考になる
-- [The Batch - deeplearning.ai](https://www.deeplearning.ai/thebatch/)
-  - Andrew Ngが主催するdeeplearning.aiの提供するメールマガジン。幅広い内容が提供されており、ethicの話やproject structureの話も含まれており、opinionatedなメールマガジン。
+- Knowledge Bases
+  - [Awesome production machine learning](https://github.com/ethicalml/awesome-production-machine-learning)
+    - MLOpsの情報を中心にproductionでのML基盤に使える技術のリストを作成している。彼らの[メールマガジン](https://ethical.institute/mle)も新しいトピックが毎週配信されて参考になる
+- News
+  - [The Batch - deeplearning.ai](https://www.deeplearning.ai/thebatch/)
+    - Andrew Ngが主催するdeeplearning.aiの提供するメールマガジン。幅広い内容が提供されており、ethicの話やproject structureの話も含まれており、opinionatedなメールマガジン。
+- Conferences
+  - [MLOps Conference NYC](https://www.mlopsnyc.com/)
+    - iguazio社が主催するMLの管理とオートメーションに関するカンファレンス
