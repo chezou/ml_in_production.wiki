@@ -38,6 +38,12 @@
 - [[1909.05372] Overton: A Data System for Monitoring and Improving Machine-Learned Products](https://arxiv.org/abs/1909.05372)
   - AppleのML基盤Overtonの紹介。データのschema, data file, model tuningの情報を与えるとTF/PyTorch/CoreMLのコードを生成しデプロイまで行う。weak supervised learning, Zero-code deep learningも重要と主張
 
+## General architectures/Surveys
+- [THE DEFINITIVE GUIDE TO Machine Learning Platforms](https://s3-us-west-2.amazonaws.com/com.cloudpulsestrat/public/TWIML_ML_Platforms.pdf)
+  - ML系Podcast TWIML AI Podcastの主催者によるML Platformの事例集。
+- [MLOpsの歩き方](https://www.lambdanote.com/products/nmonthly-vol-1-no-1-2019)
+  - 有賀によるMLOpsを中心としたML基盤の解説記事。雑誌n月刊ラムダノートは有料だが、[ドラフト版は無料](https://www.notion.so/Guide-book-for-MLOps-aab7579e4fe4496aa69f5675d989e64f)で読める
+
 # Good resources
 
 - Knowledge Bases
