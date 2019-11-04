@@ -33,6 +33,11 @@
 
 - [When is a neural net too big for production?](http://nlathia.github.io/2019/09/29/Large-NLP-in-prod/)
   - ML modelのデプロイパターンをRESTFul, Consumer, Cron Jobsの3つに整理。BERTを題材にSanicを使ったcookiecutterを紹介
+  
+## Model development automation
+
+- [Efficient and Robust Automated Machine Learning](https://papers.nips.cc/paper/5872-efficient-and-robust-automated-machine-learning)
+  - NIPS 2015。いわゆるAutoMLの類。特徴量加工、アルゴリズム選択、ハイパーパラメータチューニングを機械化。論文中で強調されていたのはメタ学習による効率化とアンサンブル構成。scikit-learnベースであり、[auto-sklearn](https://automl.github.io/auto-sklearn/master/)としてGitHubに実装が公開されている。
 
 ## Monitoring / Observability
 - [[1909.05372] Overton: A Data System for Monitoring and Improving Machine-Learned Products](https://arxiv.org/abs/1909.05372)
