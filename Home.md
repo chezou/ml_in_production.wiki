@@ -21,9 +21,17 @@
 
 # Awesome ML in production list
 
+## Overview/Rules/Philosophy
+- [Why is DevOps for Machine Learning so Different? - By Ryan Dawson](https://hackernoon.com/why-is-devops-for-machine-learning-so-different-384z32f1)
+  - MLの開発ライフサイクルを伝統的なサイクルと比較し、 Training, Live Predictions and Model Serving, Rollout, Governanceの4つの観点で整理
+- ["Requirements to achieve MLOps"](https://docs.google.com/presentation/d/17RWqPH8nIpwG-jID_UeZBCaQKoz4LVk1MLULrZdyNCs/edit#slide=id.g6ad50e93e5_0_59)
+  - MLOpsが成功するための4つの要素として、"Reproducible", "Accountable", "Collaborative", "Continuous"を掲げている
+
 ## ML pipeline/lifecycle
 - [Best Practices for MLOps](https://clouddamcdnprodep.azureedge.net/gdc/gdcBjSfBN/original)
   - MLOpsに関する5つのベストプラクティスをインフォグラフィックにまとめている
+- [Continuous Delivery for Machine Learning](https://martinfowler.com/articles/cd4ml.html)
+  - Data Engineer/Data Scientist/Machine Learning Engineerと組織が3分割されており、DSのモデルが実験環境でしか動かない事を最大の障壁として、それをどう乗り越え後段のML Engが再利用可能としCDするかの戦いだというのが明確に。各課題のOSSでのアプローチも随所に紹介がある
 
 ## Reproducibility/Notebook
 - [[1810.08055] Ten Simple Rules for Reproducible Research in Jupyter Notebooks](https://arxiv.org/abs/1810.08055)
