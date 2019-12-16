@@ -56,6 +56,10 @@
   - ML系Podcast TWIML AI Podcastの主催者によるML Platformの事例集。
 - [MLOpsの歩き方](https://www.lambdanote.com/products/nmonthly-vol-1-no-1-2019)
   - 有賀によるMLOpsを中心としたML基盤の解説記事。雑誌n月刊ラムダノートは有料だが、[ドラフト版は無料](https://www.notion.so/Guide-book-for-MLOps-aab7579e4fe4496aa69f5675d989e64f)で読める
+- [継続的改善をし続けるための機械学習基盤の課題](https://docs.google.com/presentation/d/e/2PACX-1vTbIOwmdWnnQWVkoMm0a5z6dg0UGCmuvDHGztsl_6krNn2gh-IOFl7Lo4-D_fFqzlyL-RtqemHolupn/pub?start=false&loop=false&delayms=3000)
+  - 有賀によるIBIS 2019での発表。4つのMLOpsのManifestをベースに9つのML in productionの課題を整理している
+- [Data Platform for Machine Learning](https://dl.acm.org/citation.cfm?doid=3299869.3314050)
+  - AppleのML基盤MLdpのSIGMOD'19での論文。HDFS,Blob,local等様々なストレージレイヤーを抽象化しSQLで扱える、streamデータも統合、annotatinonは別テーブルに分けデータもcopy-on-writeでバージョニングする等工夫が多い。８つのML data platformの要件は重要な示唆を示している。
 
 # Good resources
 
