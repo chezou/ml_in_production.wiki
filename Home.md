@@ -77,13 +77,14 @@
   - [SysML Conference](https://www.sysml.cc/)
     - 学習システムのベストプラクティスとデザイン原則から、実用的な機械学習ワークフローに合わせた新しい学習方法と理論の開発など、横断的な研究を対象とする
 
-- 国内で発表されたproductionizationに関する事例
-  - [What we need for?MLOps](https://speakerdeck.com/keigohtr/what-we-need-for-mlops) / Keigo Hattori(ABEJA), July 13, 2019
-  - [JapanTaxiにおけるML Ops 〜機械学習の開発運用プロセス〜](https://www.slideshare.net/tetsutarowatanabe/japantaximl-ops) / Tetsutaro Watanabe(JapanTaxi), Jul 13, 2019
-  - [メルカリの写真検索を支えるバックエンド CCSE 2019 version](https://speakerdeck.com/hnakagawa/merukarifalsexie-zhen-jian-suo-wozhi-erubatukuendo-ccse-2019-version) / 
+## 国内で発表されたproductionizationに関する事例
+- [What we need for?MLOps](https://speakerdeck.com/keigohtr/what-we-need-for-mlops) / Keigo Hattori(ABEJA), July 13, 2019
+- [JapanTaxiにおけるML Ops 〜機械学習の開発運用プロセス〜](https://www.slideshare.net/tetsutarowatanabe/japantaximl-ops) / Tetsutaro Watanabe(JapanTaxi), Jul 13, 2019
+- [メルカリの写真検索を支えるバックエンド CCSE 2019 version](https://speakerdeck.com/hnakagawa/merukarifalsexie-zhen-jian-suo-wozhi-erubatukuendo-ccse-2019-version) / 
 Hirofumi Nakagawa(メルカリ), July 13, 2019
-  - [つらくないAirflowにむけて](https://speakerdeck.com/line_developers/toward-airflow-without-pain) / Kenji Yamauchi(LINE), May 30, 2019
-  - [機械学習関連の開発を効率化した話](https://speakerdeck.com/nishiba/ji-jie-xue-xi-guan-lian-falsekai-fa-wo-xiao-lu-hua-sitahua) / 西場正浩(エムスリー), May 30, 2019
-  - [MLOps Yearning ~ 実運用システムを構築する前にデータサイエンティストが考えておきたいこと](https://www.slideshare.net/rakutentech/mlops-yearning) / 三浦航(楽天), May 16, 2019
-  - [データサイエンティストが力を発揮できるアジャイルデータ活用基盤](https://www.slideshare.net/RecruitLifestyle/ss-141912626) / 田村真一(リクルートライフスタイル), Apr 24, 2019
-  - [AI/MLシステム開発の難しさ](https://speakerdeck.com/azaazato/mlsisutemukai-fa-falsenan-sisa) / 鈴木翔太(DeNA), April 17, 2019
+- [つらくないAirflowにむけて](https://speakerdeck.com/line_developers/toward-airflow-without-pain) / Kenji Yamauchi(LINE), May 30, 2019
+- [機械学習関連の開発を効率化した話](https://speakerdeck.com/nishiba/ji-jie-xue-xi-guan-lian-falsekai-fa-wo-xiao-lu-hua-sitahua) / 西場正浩(エムスリー), May 30, 2019
+- [MLOps Yearning ~ 実運用システムを構築する前にデータサイエンティストが考えておきたいこと](https://www.slideshare.net/rakutentech/mlops-yearning) / 三浦航(楽天), May 16, 2019
+- [機械学習モデル精度の比較・管理について(How to evaluate & manage machine learning model)](https://www.slideshare.net/shunyaueta/how-to-evaluate-manage-machine-learning-model-daft) / Shunya Ueta(メルカリ), May 3, 2019
+- [データサイエンティストが力を発揮できるアジャイルデータ活用基盤](https://www.slideshare.net/RecruitLifestyle/ss-141912626) / 田村真一(リクルートライフスタイル), Apr 24, 2019
+- [AI/MLシステム開発の難しさ](https://speakerdeck.com/azaazato/mlsisutemukai-fa-falsenan-sisa) / 鈴木翔太(DeNA), April 17, 2019
