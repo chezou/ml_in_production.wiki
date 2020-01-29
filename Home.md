@@ -32,10 +32,14 @@
   - MLOpsに関する5つのベストプラクティスをインフォグラフィックにまとめている
 - [Continuous Delivery for Machine Learning](https://martinfowler.com/articles/cd4ml.html)
   - Data Engineer/Data Scientist/Machine Learning Engineerと組織が3分割されており、DSのモデルが実験環境でしか動かない事を最大の障壁として、それをどう乗り越え後段のML Engが再利用可能としCDするかの戦いだというのが明確に。各課題のOSSでのアプローチも随所に紹介がある
+- [Kubeflow Pipelinesで日本語テキスト分類の実験管理 - やむやむもやむなし](https://ymym3412.hatenablog.com/entry/2020/01/07/051653)
+  - Kubeflow PipelineとAllenNLPを使った日本語テキスト分類のパイプラインの構築例
 
 ## Reproducibility/Notebook
 - [[1810.08055] Ten Simple Rules for Reproducible Research in Jupyter Notebooks](https://arxiv.org/abs/1810.08055)
   - Jupyter Notebookの再現性に関する10のルール。途中でモデリング担当からみた分析のサイクル図があるが分析の観点が強く興味深い
+- [KubeflowとJupyter Enterprise GatewayでJupyter Notebook環境をさらに便利に | CyberAgent Developers Blog](https://developers.cyberagent.co.jp/blog/archives/24537/)
+  - KubeflowベースでJupyter Labの管理をする事例
 
 ## Model deployment
 
