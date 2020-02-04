@@ -64,6 +64,8 @@
   - 有賀によるIBIS 2019での発表。4つのMLOpsのManifestをベースに9つのML in productionの課題を整理している
 - [Data Platform for Machine Learning](https://dl.acm.org/citation.cfm?doid=3299869.3314050)
   - AppleのML基盤MLdpのSIGMOD'19での論文。HDFS,Blob,local等様々なストレージレイヤーを抽象化しSQLで扱える、streamデータも統合、annotatinonは別テーブルに分けデータもcopy-on-writeでバージョニングする等工夫が多い。８つのML data platformの要件は重要な示唆を示している。
+- [On the FaaS Track: Building Stateful Distributed Applications with Serverless Architectures](https://dl.acm.org/doi/10.1145/3361525.3361535)
+  - パブリッククラウドの普及もあり、FaaS（Function as a Service）がデータ処理基盤として使われるケースも生まれてきた。本論文では、コンテナ同士が互いにデータをやり取りするような処理を、FaaS上に乗せるための技術を提案。特に機械学習をスコープに入れている。コンテナ間で共有するオブジェクトそのものを、オブジェクト更新用のメソッドとセットでストアするオブジェクトストアを提案したところが特徴的である。
 
 # Good resources
 
