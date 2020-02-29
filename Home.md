@@ -54,6 +54,8 @@
 ## Monitoring / Observability
 - [[1909.05372] Overton: A Data System for Monitoring and Improving Machine-Learned Products](https://arxiv.org/abs/1909.05372)
   - AppleのML基盤Overtonの紹介。データのschema, data file, model tuningの情報を与えるとTF/PyTorch/CoreMLのコードを生成しデプロイまで行う。weak supervised learning, Zero-code deep learningも重要と主張
+- [Analyzing anomalies with ThirdEye](https://engineering.linkedin.com/blog/2020/analyzing-anomalies-with-thirdeye)
+  - 必ずしもML向けではないが、LinkedInにおける監視の仕組み。データキューブ化されたメトリクスを利用。複数のディメンションにまたがった分析を行う。
 
 ## General architectures/Surveys
 - [THE DEFINITIVE GUIDE TO Machine Learning Platforms](https://s3-us-west-2.amazonaws.com/com.cloudpulsestrat/public/TWIML_ML_Platforms.pdf)
