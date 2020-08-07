@@ -80,7 +80,7 @@
 - Conferences
   - [MLOps Conference NYC](https://www.mlopsnyc.com/)
     - iguazio社が主催するMLの管理とオートメーションに関するカンファレンス
-  - [USENIX OpML'19](https://www.usenix.org/conference/opml19)
+  - [USENIX OpML'19](https://www.usenix.org/conference/opml19), [USENIX OpML'20](https://www.usenix.org/conference/opml20)
     - MLのプロダクション・ライフサイクルに関するカンファレンス。研究と産業の横断的な取り組み。
   - [SysML Conference](https://www.sysml.cc/)
     - 学習システムのベストプラクティスとデザイン原則から、実用的な機械学習ワークフローに合わせた新しい学習方法と理論の開発など、横断的な研究を対象とする
